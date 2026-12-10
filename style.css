@@ -1,0 +1,152 @@
+/* TEMA CUCI MATA CUCI BAJU */
+
+:root {
+    --burgundy: #800020;
+    --burgundy-dark: #5c0018;
+    --burgundy-light: #a83250;
+    --cream: #f7f1f0;
+    --white: #ffffff;
+    --text: #38252b;
+}
+
+body {
+    background-color: var(--cream) !important;
+    color: var(--text);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--burgundy) !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* TOMBOL */
+.btn-primary,
+.btn-success {
+    background-color: var(--burgundy) !important;
+    border-color: var(--burgundy) !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+    background-color: var(--burgundy-dark) !important;
+    border-color: var(--burgundy-dark) !important;
+}
+
+.btn-warning {
+    background-color: #d8a65d !important;
+    border-color: #d8a65d !important;
+    color: #38252b !important;
+}
+
+.btn-info {
+    background-color: #ead3d8 !important;
+    border-color: #ead3d8 !important;
+    color: var(--burgundy) !important;
+}
+
+.btn-light {
+    color: var(--burgundy) !important;
+}
+
+/* KARTU */
+.card {
+    background-color: var(--white);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(80, 0, 25, 0.08) !important;
+    margin-bottom: 15px;
+}
+
+/* JUDUL */
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: var(--burgundy);
+    font-weight: 700;
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border-radius: 9px;
+    border: 1px solid #e3cbd1;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--burgundy);
+    box-shadow: 0 0 0 0.2rem rgba(128, 0, 32, 0.12);
+}
+
+/* TABEL */
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: var(--burgundy) !important;
+    color: white !important;
+    border-color: var(--burgundy);
+}
+
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+    background-color: #fbf3f5;
+}
+
+.table-bordered {
+    border-color: #ead9de;
+}
+
+/* BADGE DAN ALERT */
+.alert-danger {
+    border-radius: 10px;
+}
+
+.text-primary {
+    color: var(--burgundy) !important;
+}
+
+/* TOMBOL UMUM */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 8px 14px;
+}
+
+/* FOOTER */
+footer {
+    color: #806a71;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 15px !important;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
